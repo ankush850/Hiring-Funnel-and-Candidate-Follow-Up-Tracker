@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hiring Funnel &amp; Candidate Follow-Up Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">HF</div>
+        <div>
+          <h1>Hiring Funnel &amp; Follow-Up Tracker</h1>
+          <p class="subtitle">Recruitment Analytics &bull; Candidate Follow-Up SLA &bull; ML Hire Predictor</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="health-pill" class="pill pill-ok">API Connected</span>
+        <button id="btn-refresh-all" class="btn btn-secondary">Refresh Data</button>
+      </div>
+    </header>
+
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="overview">Funnel Dashboard</button>
+      <button class="tab-btn" data-tab="candidates">Candidates Pipeline</button>
+      <button class="tab-btn" data-tab="followups">Follow-Up Tracker <span id="nav-followup-badge" class="badge">0</span></button>
+      <button class="tab-btn" data-tab="ml">ML Predictor &amp; Insights</button>
+      <button class="tab-btn" data-tab="segments">Recruiters, Experience &amp; Salary</button>
+    </nav>
+
+    <main class="content">
+      <!-- TAB 1: OVERVIEW -->
+      <section id="tab-overview" class="tab-panel active">
+        <div class="kpi-grid" id="kpi-grid"></div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Recruitment Funnel Stages</h2>
+              <span class="muted">Applications &rarr; Shortlisted &rarr; Interviews &rarr; Hired</span>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-funnel"></canvas></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Stage Conversion &amp; Drop-Offs</h2>
+              <span class="muted">Absolute &amp; relative attrition</span>
+            </div>
+            <div id="conversion-breakdown" class="conversion-list"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Applications vs. Hires by Source</h2>
+              <span class="muted">Volume vs. conversion efficiency</span>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-sources"></canvas></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Top Positions by Application Volume</h2>
+              <span class="muted">Applications &amp; hire counts</span>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-positions"></canvas></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: CANDIDATES -->
+      <section id="tab-candidates" class="tab-panel">
+        <div class="card">
+          <div class="toolbar">
+            <div class="filters">
+              <input id="cand-search" type="search" placeholder="Search ID, position, recruiter..." />
+              <select id="cand-status"><option value="">All Statuses</option></select>
+              <select id="cand-source"><option value="">All Sources</option></select>
+              <select id="cand-position"><option value="">All Positions</option></select>
+              <select id="cand-recruiter"><option value="">All Recruiters</option></select>
+            </div>
+            <button id="btn-open-add-cand" class="btn btn-primary">+ Add Candidate</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Applied</th>
+                  <th>Position</th>
+                  <th>Source</th>
+                  <th>Exp</th>
+                  <th>Salary (SAR)</th>
+                  <th>Status</th>
+                  <th>Interview</th>
+                  <th>Recruiter</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="candidates-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: FOLLOW-UP TRACKER -->
+      <section id="tab-followups" class="tab-panel">
+        <div class="kpi-grid kpi-grid-4" id="followup-kpis"></div>
+        <div class="card">
+          <div class="toolbar">
+            <div class="filters">
+              <select id="fu-filter-status">
+                <option value="">All Follow-Up Statuses</option>
+                <option value="Pending" selected>Pending</option>
+                <option value="Completed">Completed</option>
+                <option value="Cancelled">Cancelled</option>
+              </select>
+              <select id="fu-filter-priority">
+                <option value="">All Priorities</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+              </select>
+              <select id="fu-filter-recruiter"><option value="">All Recruiters</option></select>
+            </div>
+            <div class="btn-group">
+              <button id="btn-auto-flag" class="btn btn-secondary">Auto-Flag Stalled Candidates</button>
+              <button id="btn-open-add-fu" class="btn btn-primary">+ New Follow-Up</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Candidate</th>
+                  <th>Position</th>
+                  <th>Recruiter</th>
+                  <th>Type</th>
+                  <th>Due Date</th>
+                  <th>Priority</th>
+                  <th>Status</th>
+                  <th>Notes</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="followups-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ML PREDICTOR -->
+      <section id="tab-ml" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Candidate Outcome Predictor (ML)</h2>
+              <button id="btn-retrain-ml" class="btn btn-secondary btn-sm">Retrain Models</button>
+            </div>
+            <form id="ml-predict-form" class="form-grid">
+              <label>Position
+                <select name="position_applied_for" id="ml-position" required></select>
+              </label>
+              <label>Application Source
+                <select name="application_source" id="ml-source" required></select>
+              </label>
+              <label>Recruiter
+                <select name="recruiter_assigned" id="ml-recruiter" required></select>
+              </label>
+              <label>Nationality
+                <select name="nationality" id="ml-nationality" required></select>
+              </label>
+              <label>Age
+                <input type="number" name="age" min="18" max="75" value="30" required />
+              </label>
+              <label>Years of Experience
+                <input type="number" name="years_of_experience" min="0" max="55" value="6" required />
+              </label>
+              <label>Expected Salary (SAR)
+                <input type="number" name="expected_salary_sar" min="1000" step="100" value="9500" required />
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Predict Hire &amp; Shortlist Odds</button>
+              </div>
+            </form>
+            <div id="ml-result-box" class="ml-result hidden"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-header">
+              <h2>Top Predictive Features (Hire Model)</h2>
+              <span class="muted" id="ml-metrics-badge">RandomForest</span>
+            </div>
+            <div id="ml-metrics-summary" class="metrics-strip"></div>
+            <div class="chart-wrap"><canvas id="chart-features"></canvas></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Top-Scored Active Candidates in Pipeline</h2>
+            <span class="muted">Ranked by ML Hire Probability</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Candidate</th>
+                  <th>Position</th>
+                  <th>Source</th>
+                  <th>Exp</th>
+                  <th>Salary (SAR)</th>
+                  <th>Stage</th>
+                  <th>Shortlist %</th>
+                  <th>Hire %</th>
+                  <th>Tier</th>
+                </tr>
+              </thead>
+              <tbody id="ml-scores-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: SEGMENTS -->
+      <section id="tab-segments" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Recruiter Workload &amp; Hires</h2>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-recruiters"></canvas></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h2>Data Quality Audit</h2>
+              <span class="muted">Automated validation checks</span>
+            </div>
+            <div id="quality-panel" class="conversion-list"></div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-header">
+              <h2>Hire Rate by Experience Band</h2>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-experience"></canvas></div>
+          </div>
+          <div class="card">
+            <div class="card-header">
+              <h2>Hire Rate by Expected Salary Band (SAR)</h2>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-salary"></canvas></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL: ADD CANDIDATE -->
+  <div id="modal-candidate" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Add New Candidate</h3>
+        <button class="modal-close" data-close="modal-candidate">&times;</button>
+      </div>
+      <form id="form-add-candidate" class="form-grid">
+        <label>Application Date <input type="date" name="application_date" required /></label>
+        <label>Position <select name="position_applied_for" id="add-cand-pos" required></select></label>
+        <label>Source <select name="application_source" id="add-cand-src" required></select></label>
+        <label>Recruiter <select name="recruiter_assigned" id="add-cand-rec" required></select></label>
+        <label>Nationality <select name="nationality" id="add-cand-nat" required></select></label>
+        <label>Age <input type="number" name="age" min="18" max="75" value="28" required /></label>
+        <label>Experience (yrs) <input type="number" name="years_of_experience" min="0" max="55" value="4" required /></label>
+        <label>Expected Salary (SAR) <input type="number" name="expected_salary_sar" min="1000" step="100" value="9000" required /></label>
+        <div class="form-actions">
+          <button type="button" class="btn btn-secondary" data-close="modal-candidate">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Candidate</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL: ADD FOLLOW-UP -->
+  <div id="modal-followup" class="modal hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Schedule Candidate Follow-Up</h3>
+        <button class="modal-close" data-close="modal-followup">&times;</button>
+      </div>
+      <form id="form-add-followup" class="form-grid">
+        <label>Candidate ID <input type="text" name="candidate_id" id="fu-cand-id" placeholder="e.g. CND0004" required /></label>
+        <label>Recruiter <select name="recruiter_assigned" id="add-fu-rec" required></select></label>
+        <label>Follow-Up Type
+          <select name="follow_up_type">
+            <option value="Email">Email</option>
+            <option value="Phone Call">Phone Call</option>
+            <option value="Interview Reminder">Interview Reminder</option>
+            <option value="Offer Follow-up">Offer Follow-up</option>
+            <option value="Feedback Check-in">Feedback Check-in</option>
+          </select>
+        </label>
+        <label>Due Date <input type="date" name="due_date" id="fu-due-date" required /></label>
+        <label>Priority
+          <select name="priority">
+            <option value="High">High</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Low">Low</option>
+          </select>
+        </label>
+        <label class="full-span">Notes <input type="text" name="notes" placeholder="Next action or context..." /></label>
+        <div class="form-actions">
+          <button type="button" class="btn btn-secondary" data-close="modal-followup">Cancel</button>
+          <button type="submit" class="btn btn-primary">Create Follow-Up</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
