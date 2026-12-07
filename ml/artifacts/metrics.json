@@ -1,0 +1,148 @@
+{
+  "trained_at": "2026-12-07T14:58:34.514533+00:00",
+  "records_used": 350,
+  "hire_model": {
+    "model_name": "Hire Probability (RandomForest)",
+    "dataset_size": 350,
+    "positive_rate": 0.1,
+    "accuracy": 0.8714,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.5556,
+    "cv_roc_auc_mean": 0.5723,
+    "cv_roc_auc_std": 0.1046,
+    "confusion_matrix": [
+      [
+        61,
+        2
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "top_features": [
+      {
+        "feature": "Salary Per Exp Year",
+        "importance": 0.1556
+      },
+      {
+        "feature": "Expected Salary Sar",
+        "importance": 0.1445
+      },
+      {
+        "feature": "Age",
+        "importance": 0.1268
+      },
+      {
+        "feature": "Years Of Experience",
+        "importance": 0.0992
+      },
+      {
+        "feature": "Application Source Job Fair",
+        "importance": 0.0352
+      },
+      {
+        "feature": "Recruiter Assigned Maha Al-Ghamdi",
+        "importance": 0.0267
+      },
+      {
+        "feature": "Recruiter Assigned Layla Al-Otaibi",
+        "importance": 0.0202
+      },
+      {
+        "feature": "Nationality Saudi",
+        "importance": 0.0195
+      },
+      {
+        "feature": "Position Applied For Marketing Coordinator",
+        "importance": 0.0185
+      },
+      {
+        "feature": "Application Source Indeed",
+        "importance": 0.0185
+      },
+      {
+        "feature": "Position Applied For Data Analyst",
+        "importance": 0.0176
+      },
+      {
+        "feature": "Position Applied For Software Engineer",
+        "importance": 0.0172
+      }
+    ]
+  },
+  "shortlist_model": {
+    "model_name": "Shortlist Probability (RandomForest)",
+    "dataset_size": 350,
+    "positive_rate": 0.5429,
+    "accuracy": 0.5,
+    "precision": 0.5405,
+    "recall": 0.5263,
+    "f1_score": 0.5333,
+    "roc_auc": 0.5304,
+    "cv_roc_auc_mean": 0.5888,
+    "cv_roc_auc_std": 0.0861,
+    "confusion_matrix": [
+      [
+        15,
+        17
+      ],
+      [
+        18,
+        20
+      ]
+    ],
+    "top_features": [
+      {
+        "feature": "Expected Salary Sar",
+        "importance": 0.1819
+      },
+      {
+        "feature": "Age",
+        "importance": 0.1317
+      },
+      {
+        "feature": "Salary Per Exp Year",
+        "importance": 0.1176
+      },
+      {
+        "feature": "Years Of Experience",
+        "importance": 0.1112
+      },
+      {
+        "feature": "Recruiter Assigned Reem Al-Harbi",
+        "importance": 0.0432
+      },
+      {
+        "feature": "Nationality Syrian",
+        "importance": 0.0291
+      },
+      {
+        "feature": "Application Source Linkedin",
+        "importance": 0.0267
+      },
+      {
+        "feature": "Recruiter Assigned Maha Al-Ghamdi",
+        "importance": 0.0217
+      },
+      {
+        "feature": "Application Source Referral",
+        "importance": 0.0216
+      },
+      {
+        "feature": "Position Applied For Marketing Coordinator",
+        "importance": 0.0196
+      },
+      {
+        "feature": "Nationality Indian",
+        "importance": 0.0196
+      },
+      {
+        "feature": "Application Source Company Website",
+        "importance": 0.0169
+      }
+    ]
+  }
+}
