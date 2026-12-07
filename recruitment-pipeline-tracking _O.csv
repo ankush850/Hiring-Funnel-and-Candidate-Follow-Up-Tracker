@@ -1,0 +1,351 @@
+candidate_id,application_date,position_applied_for,application_source,nationality,age,years_of_experience,expected_salary_sar,status,nomination,interview_status,recruiter_assigned
+CND0001,2026-05-06,Sales Executive,Recruitment Agency,Jordanian,34,12,10486,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0002,2026-03-15,Customer Service Representative,Job Fair,Saudi,25,1,15737,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0003,2026-02-21,Marketing Coordinator,Walk-in,Yemeni,49,1,25053,Hired,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0004,2025-04-01,Data Analyst,Bayt.com,Saudi,28,0,10065,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0005,2025-08-29,Customer Service Representative,LinkedIn,Saudi,25,1,6492,Rejected,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0006,2026-05-03,Customer Service Representative,Recruitment Agency,Saudi,45,6,7649,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0007,2026-05-12,Accountant,Referral,Egyptian,45,8,3595,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0008,2026-06-19,Content Writer,Company Website,Indian,35,9,10069,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0009,2025-12-07,Data Analyst,Company Website,Syrian,43,19,24751,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0010,2025-06-13,Executive Assistant,LinkedIn,Indian,23,2,10173,Shortlisted,Shortlisted,Not Scheduled,Omar Fahad
+CND0011,2025-12-21,Content Writer,Bayt.com,Filipino,52,16,7753,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0012,2026-05-10,Software Engineer,Job Fair,Yemeni,24,2,3764,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0013,2025-12-13,Marketing Coordinator,LinkedIn,Saudi,30,2,12990,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0014,2025-01-29,Network Engineer,Company Website,Sudanese,34,13,7657,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0015,2025-11-12,Marketing Coordinator,Company Website,Lebanese,29,8,9642,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0016,2025-09-28,Accountant,LinkedIn,Pakistani,41,20,6478,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0017,2025-05-22,Data Analyst,Job Fair,Syrian,29,2,3596,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0018,2025-10-16,Marketing Coordinator,LinkedIn,Lebanese,29,4,9832,Interview Scheduled,Shortlisted,Scheduled,Khalid Ibrahim
+CND0019,2026-01-22,Sales Executive,LinkedIn,Saudi,33,11,13275,Interviewed,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0020,2025-01-09,Customer Service Representative,Recruitment Agency,Saudi,45,14,19907,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0021,2025-11-18,Business Development Manager,LinkedIn,Moroccan,23,0,7816,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0022,2025-04-11,Customer Service Representative,Company Website,Tunisian,55,19,4109,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0023,2025-07-14,Customer Service Representative,LinkedIn,Jordanian,25,4,16500,Shortlisted,Shortlisted,Not Scheduled,Omar Fahad
+CND0024,2025-03-19,HR Specialist,Walk-in,Saudi,25,3,10469,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0025,2026-02-16,Data Analyst,Referral,Indian,25,1,4177,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0026,2026-03-14,HR Specialist,Company Website,Egyptian,50,25,5894,Interview Scheduled,Shortlisted,Scheduled,Nourah Saleh
+CND0027,2026-05-07,Project Manager,Bayt.com,Saudi,32,7,8119,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0028,2025-09-26,Operations Supervisor,Recruitment Agency,Lebanese,36,15,19895,Offer Extended,Shortlisted,Completed - Passed,Nourah Saleh
+CND0029,2025-01-07,Graphic Designer,Bayt.com,British,31,5,6396,Hired,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0030,2026-01-20,Software Engineer,LinkedIn,Filipino,50,3,29670,Interview Scheduled,Shortlisted,Scheduled,Yousef Al-Qahtani
+CND0031,2025-07-13,Data Analyst,Referral,Filipino,37,2,24829,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0032,2025-07-24,Business Development Manager,LinkedIn,Pakistani,36,8,12660,Interview Scheduled,Shortlisted,Scheduled,Khalid Ibrahim
+CND0033,2025-06-28,Marketing Coordinator,Company Website,Egyptian,45,19,7692,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0034,2025-01-20,Graphic Designer,Bayt.com,Pakistani,25,4,9907,Interview Scheduled,Shortlisted,Scheduled,Maha Al-Ghamdi
+CND0035,2025-06-01,Marketing Coordinator,Walk-in,Tunisian,27,2,5879,Shortlisted,Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0036,2026-06-27,Software Engineer,Job Fair,Syrian,24,2,5912,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0037,2026-04-24,Customer Service Representative,Job Fair,Filipino,22,0,4421,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0038,2026-06-24,Operations Supervisor,LinkedIn,Saudi,55,19,10195,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0039,2025-01-10,Sales Executive,LinkedIn,Egyptian,25,0,5600,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0040,2025-10-09,Accountant,LinkedIn,Filipino,46,5,3738,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0041,2026-06-22,Marketing Coordinator,Recruitment Agency,Sudanese,48,2,7724,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0042,2025-06-28,Operations Supervisor,Company Website,Jordanian,22,1,9665,Rejected,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0043,2025-04-25,Data Analyst,LinkedIn,Yemeni,40,12,5975,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0044,2026-01-21,Accountant,Company Website,Jordanian,31,2,25049,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0045,2026-01-07,Content Writer,Company Website,Yemeni,26,1,7682,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0046,2025-01-28,Graphic Designer,Referral,Saudi,48,18,16181,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0047,2026-06-11,Software Engineer,Indeed,Filipino,39,3,6178,Offer Extended,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0048,2025-08-06,Marketing Coordinator,Company Website,Saudi,37,5,9887,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0049,2025-02-06,HR Specialist,Company Website,Indian,42,18,9809,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0050,2025-02-03,Sales Executive,LinkedIn,Saudi,21,0,9968,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0051,2025-02-26,Business Development Manager,Company Website,Sudanese,22,1,19635,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0052,2025-03-14,Accountant,Company Website,Indian,37,3,7756,Rejected,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0053,2025-03-21,Sales Executive,Indeed,Bangladeshi,40,7,12649,Rejected,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0054,2025-07-31,Data Analyst,LinkedIn,Saudi,29,7,16007,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0055,2025-01-10,Warehouse Supervisor,Indeed,Filipino,33,2,7768,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0056,2025-08-27,Operations Supervisor,Company Website,Indian,49,15,10485,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0057,2025-12-21,Project Manager,Recruitment Agency,Egyptian,46,24,10163,Hired,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0058,2026-04-11,Customer Service Representative,Referral,Saudi,35,12,10097,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0059,2025-12-01,Customer Service Representative,LinkedIn,Yemeni,42,9,5549,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0060,2025-08-15,Sales Executive,Company Website,Lebanese,28,2,9618,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0061,2025-01-19,Operations Supervisor,LinkedIn,Pakistani,26,1,6081,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0062,2025-01-10,Marketing Coordinator,Job Fair,Nepalese,46,9,25325,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0063,2026-02-18,Graphic Designer,LinkedIn,Indian,51,5,4155,Rejected,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0064,2025-10-24,Marketing Coordinator,LinkedIn,Syrian,42,11,13171,Shortlisted,Shortlisted,Not Scheduled,Nourah Saleh
+CND0065,2025-04-03,Graphic Designer,LinkedIn,Egyptian,52,10,15641,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0066,2026-03-30,HR Specialist,Referral,Saudi,35,0,8385,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0067,2026-01-08,Data Analyst,Company Website,Indian,33,0,9811,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0068,2025-07-25,Sales Executive,Indeed,Indian,31,0,5669,Withdrawn,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0069,2026-04-07,Software Engineer,Job Fair,Lebanese,36,11,9884,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0070,2026-05-07,Project Manager,Indeed,Pakistani,30,5,8424,Offer Extended,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0071,2025-03-22,HR Specialist,Job Fair,Pakistani,24,1,12811,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0072,2025-01-29,Graphic Designer,Job Fair,Pakistani,38,8,6127,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0073,2026-01-22,Graphic Designer,Indeed,Bangladeshi,33,7,13181,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0074,2025-10-29,Sales Executive,Indeed,Egyptian,29,8,7640,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0075,2025-02-19,Software Engineer,Referral,Sudanese,25,2,6022,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0076,2026-02-06,Marketing Coordinator,Recruitment Agency,Indian,28,4,8218,Rejected,Shortlisted,Completed - Failed,Khalid Ibrahim
+CND0077,2025-12-24,Project Manager,Referral,Pakistani,29,8,8458,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0078,2025-06-15,Project Manager,Job Fair,Egyptian,21,0,4308,Hired,Shortlisted,Completed - Passed,Nourah Saleh
+CND0079,2025-11-29,Customer Service Representative,LinkedIn,Saudi,35,13,5830,Hired,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0080,2025-11-12,Project Manager,LinkedIn,Saudi,47,8,8244,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0081,2025-02-12,Graphic Designer,LinkedIn,Nepalese,36,9,7811,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0082,2026-04-21,Warehouse Supervisor,Walk-in,Saudi,50,22,13303,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0083,2026-05-14,Project Manager,Walk-in,Bangladeshi,26,5,10426,Rejected,Shortlisted,Cancelled,Omar Fahad
+CND0084,2026-06-18,Software Engineer,Job Fair,British,30,0,12564,Withdrawn,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0085,2026-01-08,Network Engineer,Referral,Filipino,46,25,10267,Under Review,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0086,2025-03-12,HR Specialist,Job Fair,Saudi,30,2,20169,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0087,2026-01-13,Operations Supervisor,Referral,Sudanese,55,16,3580,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0088,2025-09-05,Sales Executive,Referral,Egyptian,51,8,16202,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0089,2025-08-24,Project Manager,Recruitment Agency,Filipino,37,6,13500,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0090,2025-09-29,Warehouse Supervisor,LinkedIn,Sudanese,51,13,9776,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0091,2025-04-29,Software Engineer,Company Website,Syrian,39,18,24708,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0092,2025-08-31,Software Engineer,Job Fair,Indian,48,22,8200,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0093,2025-01-16,HR Specialist,Recruitment Agency,Indian,39,12,8413,Offer Extended,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0094,2026-02-11,HR Specialist,Recruitment Agency,Jordanian,52,9,10415,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0095,2026-03-15,Accountant,Referral,Egyptian,53,1,7664,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0096,2025-06-26,Data Analyst,Indeed,Saudi,41,19,10441,Interviewed,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0097,2025-07-06,Software Engineer,LinkedIn,Pakistani,31,6,7809,Rejected,Shortlisted,Completed - Failed,Khalid Ibrahim
+CND0098,2025-06-18,Executive Assistant,Referral,Jordanian,46,25,24851,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0099,2025-04-27,Sales Executive,Company Website,Saudi,42,1,5890,Offer Extended,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0100,2025-03-28,Customer Service Representative,Job Fair,Indian,46,1,16498,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0101,2025-04-14,Sales Executive,Company Website,Saudi,50,12,7962,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0102,2025-09-07,HR Specialist,Company Website,Saudi,24,2,5769,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0103,2026-03-22,Customer Service Representative,LinkedIn,Tunisian,45,10,20398,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0104,2025-10-17,Accountant,Job Fair,Sudanese,49,0,24592,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0105,2025-11-24,Software Engineer,Company Website,Jordanian,48,10,8038,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0106,2025-03-21,Business Development Manager,LinkedIn,Sudanese,33,5,13042,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0107,2025-05-29,Customer Service Representative,Company Website,Bangladeshi,26,4,8491,Withdrawn,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0108,2025-10-10,Customer Service Representative,Referral,Saudi,34,0,6247,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0109,2025-04-24,Project Manager,Company Website,Sudanese,46,9,16345,Rejected,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0110,2026-05-12,Software Engineer,Job Fair,Lebanese,45,13,7882,Hired,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0111,2025-02-03,HR Specialist,LinkedIn,Bangladeshi,52,17,24896,Rejected,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0112,2025-02-21,Operations Supervisor,LinkedIn,Lebanese,37,10,8236,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0113,2025-09-28,Project Manager,LinkedIn,Saudi,53,5,8035,Rejected,Shortlisted,Completed - Failed,Omar Fahad
+CND0114,2025-12-22,Data Analyst,Job Fair,Yemeni,45,15,10432,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0115,2026-06-30,Network Engineer,Recruitment Agency,Egyptian,42,6,4316,Hired,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0116,2025-01-02,Project Manager,Referral,Filipino,54,0,9765,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0117,2025-08-18,HR Specialist,LinkedIn,Jordanian,51,20,12706,Rejected,Shortlisted,Completed - Failed,Omar Fahad
+CND0118,2026-03-05,Business Development Manager,LinkedIn,Egyptian,38,9,7879,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0119,2025-02-03,Warehouse Supervisor,Indeed,Bangladeshi,38,7,10151,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0120,2025-06-08,Marketing Coordinator,Recruitment Agency,Egyptian,21,0,10318,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0121,2026-06-16,Data Analyst,Referral,Filipino,48,13,12733,Interviewed,Shortlisted,Completed - Passed,Omar Fahad
+CND0122,2025-05-02,Content Writer,Company Website,Egyptian,53,13,7936,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0123,2025-07-10,Software Engineer,LinkedIn,Indian,25,2,8245,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0124,2026-05-11,Sales Executive,Recruitment Agency,Indian,35,12,12691,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0125,2025-03-20,Customer Service Representative,Company Website,Egyptian,43,4,16285,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0126,2025-03-24,Content Writer,Referral,British,33,6,8128,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0127,2025-11-27,Software Engineer,Referral,Egyptian,22,0,12500,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0128,2025-03-16,Software Engineer,Job Fair,Saudi,22,0,6190,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0129,2025-03-21,Project Manager,Referral,Jordanian,49,0,10301,Interview Scheduled,Shortlisted,Scheduled,Yousef Al-Qahtani
+CND0130,2025-07-22,Project Manager,LinkedIn,Pakistani,29,0,30079,Offer Extended,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0131,2026-06-11,Accountant,Job Fair,Egyptian,27,2,5865,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0132,2026-04-08,Data Analyst,LinkedIn,Filipino,47,9,24541,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0133,2026-04-16,Software Engineer,Referral,Indian,25,2,13322,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0134,2025-02-07,Data Analyst,Company Website,Saudi,40,7,10279,Rejected,Shortlisted,Completed - Failed,Khalid Ibrahim
+CND0135,2026-03-19,Business Development Manager,LinkedIn,Filipino,22,0,15855,Interview Scheduled,Shortlisted,Scheduled,Layla Al-Otaibi
+CND0136,2025-07-08,Software Engineer,Referral,Saudi,29,7,20114,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0137,2025-05-28,Software Engineer,Referral,Filipino,23,1,3582,Rejected,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0138,2025-08-24,Warehouse Supervisor,Job Fair,Saudi,53,15,24684,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0139,2025-06-04,Business Development Manager,LinkedIn,Bangladeshi,48,19,8169,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0140,2026-03-25,Customer Service Representative,LinkedIn,Jordanian,31,10,16367,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0141,2025-05-08,Graphic Designer,Referral,Pakistani,40,19,5708,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0142,2025-12-12,Data Analyst,LinkedIn,Saudi,23,1,16064,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0143,2025-08-09,Customer Service Representative,Company Website,American,40,19,15503,Hired,Shortlisted,Completed - Passed,Nourah Saleh
+CND0144,2025-05-15,Project Manager,Indeed,Indian,48,0,30445,Interviewed,Shortlisted,Completed - Passed,Omar Fahad
+CND0145,2025-05-18,Business Development Manager,Job Fair,Saudi,38,6,19643,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0146,2025-07-08,Sales Executive,LinkedIn,Yemeni,45,16,9530,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0147,2026-04-03,Business Development Manager,Referral,Syrian,27,2,5966,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0148,2025-05-03,Operations Supervisor,Recruitment Agency,Indian,44,1,9892,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0149,2025-07-09,Business Development Manager,LinkedIn,Jordanian,39,8,8115,Hired,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0150,2025-10-11,Executive Assistant,Recruitment Agency,Yemeni,41,12,12500,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0151,2026-04-24,Operations Supervisor,Indeed,Pakistani,44,3,9802,Withdrawn,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0152,2025-10-19,Accountant,Indeed,Indian,46,7,3743,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0153,2026-04-12,Graphic Designer,LinkedIn,Indian,40,12,15914,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0154,2025-04-20,Executive Assistant,LinkedIn,Bangladeshi,33,8,25362,Offer Extended,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0155,2025-02-04,Customer Service Representative,LinkedIn,Pakistani,25,3,5884,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0156,2025-05-14,Business Development Manager,Referral,Pakistani,30,8,3944,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0157,2025-04-28,Software Engineer,LinkedIn,Nepalese,52,14,4114,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0158,2025-04-29,Marketing Coordinator,LinkedIn,Saudi,35,9,13436,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0159,2026-04-27,Business Development Manager,Referral,Sudanese,35,3,19506,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0160,2025-08-10,Warehouse Supervisor,Company Website,Indian,44,21,15775,Interview Scheduled,Shortlisted,Scheduled,Maha Al-Ghamdi
+CND0161,2025-02-12,Project Manager,Company Website,Indian,30,3,10050,Rejected,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0162,2025-04-02,Marketing Coordinator,Company Website,Filipino,45,24,20151,Interview Scheduled,Shortlisted,Scheduled,Nourah Saleh
+CND0163,2025-07-05,Accountant,Job Fair,Filipino,26,1,15523,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0164,2026-03-01,Content Writer,Referral,Jordanian,32,7,3627,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0165,2025-08-15,Software Engineer,Walk-in,Egyptian,43,10,15747,Rejected,Shortlisted,Completed - Failed,Reem Al-Harbi
+CND0166,2025-04-30,Sales Executive,Company Website,Egyptian,37,8,13379,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0167,2025-03-06,Marketing Coordinator,Bayt.com,Moroccan,39,13,5883,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0168,2025-02-16,Marketing Coordinator,LinkedIn,Jordanian,29,8,29792,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0169,2025-06-10,Customer Service Representative,LinkedIn,Pakistani,33,6,13179,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0170,2025-10-01,Graphic Designer,Referral,Bangladeshi,22,0,4399,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0171,2025-06-22,Marketing Coordinator,Referral,Moroccan,48,24,15658,Interview Scheduled,Shortlisted,Scheduled,Layla Al-Otaibi
+CND0172,2026-01-02,Data Analyst,Referral,Saudi,53,14,8347,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0173,2026-03-01,Data Analyst,Bayt.com,Jordanian,28,0,15727,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0174,2025-10-05,Project Manager,LinkedIn,Saudi,45,2,24583,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0175,2025-07-05,Network Engineer,Bayt.com,Saudi,41,3,10435,Offer Extended,Shortlisted,Completed - Passed,Omar Fahad
+CND0176,2025-01-18,Graphic Designer,LinkedIn,Jordanian,28,5,9851,Offer Extended,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0177,2025-09-16,Executive Assistant,Referral,Lebanese,22,0,7531,Hired,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0178,2025-06-19,Sales Executive,Recruitment Agency,Pakistani,32,5,8307,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0179,2026-04-04,Sales Executive,Recruitment Agency,Yemeni,37,12,8076,Offer Extended,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0180,2026-01-02,Software Engineer,Company Website,Saudi,51,24,16490,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0181,2025-07-15,Project Manager,Referral,Saudi,25,2,6305,Rejected,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0182,2025-08-25,Sales Executive,Job Fair,Bangladeshi,49,23,12575,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0183,2026-04-06,Project Manager,LinkedIn,Saudi,31,2,12931,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0184,2025-08-21,Warehouse Supervisor,Referral,Bangladeshi,27,5,8477,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0185,2025-06-02,Customer Service Representative,LinkedIn,Sudanese,49,3,19614,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0186,2026-02-23,Graphic Designer,Indeed,Saudi,25,0,9709,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0187,2025-10-02,Sales Executive,Referral,Lebanese,28,5,6210,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0188,2025-10-29,Network Engineer,Company Website,Saudi,37,0,9561,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0189,2026-04-10,Software Engineer,Indeed,Syrian,55,0,9851,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0190,2025-05-17,Data Analyst,Recruitment Agency,Filipino,32,1,13257,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0191,2026-02-13,Operations Supervisor,Job Fair,Bangladeshi,53,10,3672,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0192,2025-10-23,Accountant,Company Website,Indian,42,5,15885,Hired,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0193,2026-06-13,Software Engineer,Recruitment Agency,Yemeni,51,16,12673,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0194,2026-04-02,Sales Executive,Company Website,Syrian,41,9,12562,Withdrawn,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0195,2025-05-26,HR Specialist,Company Website,Egyptian,38,17,13276,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0196,2025-11-09,Sales Executive,Company Website,Saudi,32,0,4222,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0197,2026-04-12,Sales Executive,Recruitment Agency,British,54,6,9724,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0198,2025-11-10,Software Engineer,Company Website,Saudi,46,13,19751,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0199,2026-03-13,Software Engineer,LinkedIn,Saudi,48,5,20031,Shortlisted,Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0200,2026-03-28,Customer Service Representative,LinkedIn,Saudi,38,0,8177,Withdrawn,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0201,2026-04-15,Data Analyst,Referral,Saudi,47,7,5961,Shortlisted,Shortlisted,Not Scheduled,Nourah Saleh
+CND0202,2026-02-04,Accountant,LinkedIn,Indian,26,3,30208,Hired,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0203,2026-06-05,Software Engineer,Recruitment Agency,Saudi,50,20,19602,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0204,2025-03-30,Customer Service Representative,Company Website,Jordanian,44,11,13106,Under Review,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0205,2025-10-08,Software Engineer,LinkedIn,Bangladeshi,25,0,9709,Interview Scheduled,Shortlisted,Scheduled,Omar Fahad
+CND0206,2025-02-17,Graphic Designer,Indeed,British,55,19,9733,Rejected,Shortlisted,Completed - Failed,Khalid Ibrahim
+CND0207,2025-08-17,Software Engineer,Bayt.com,Egyptian,29,4,20413,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0208,2025-06-20,Customer Service Representative,Referral,Saudi,54,3,8203,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0209,2025-12-13,Network Engineer,Recruitment Agency,Bangladeshi,38,15,12944,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0210,2026-04-01,Marketing Coordinator,Referral,Pakistani,48,11,6489,Applied,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0211,2025-04-24,Customer Service Representative,Company Website,Pakistani,47,15,12618,Offer Extended,Shortlisted,Completed - Passed,Omar Fahad
+CND0212,2025-06-12,Network Engineer,Job Fair,Syrian,26,2,8423,Under Review,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0213,2026-04-23,Project Manager,LinkedIn,Sudanese,31,9,9620,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0214,2026-03-18,Software Engineer,Referral,Saudi,33,0,7521,Interviewed,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0215,2025-06-11,Project Manager,Company Website,Moroccan,37,2,4144,Rejected,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0216,2025-07-08,Executive Assistant,Walk-in,Saudi,27,3,4247,Rejected,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0217,2025-05-02,Sales Executive,LinkedIn,Saudi,23,1,9523,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0218,2026-01-13,Marketing Coordinator,Indeed,Egyptian,44,2,16114,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0219,2026-06-16,Marketing Coordinator,LinkedIn,Filipino,52,13,15512,Interviewed,Shortlisted,Completed - Passed,Omar Fahad
+CND0220,2025-10-06,Customer Service Representative,LinkedIn,Saudi,33,7,13361,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0221,2025-07-09,Sales Executive,Company Website,Filipino,30,6,3975,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0222,2026-06-07,Software Engineer,Company Website,Saudi,34,10,9998,Rejected,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0223,2025-11-23,Operations Supervisor,Indeed,Tunisian,47,16,9550,Offer Extended,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0224,2026-01-05,Software Engineer,Indeed,Saudi,23,0,19736,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0225,2026-04-13,Sales Executive,LinkedIn,Jordanian,29,7,15616,Rejected,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0226,2025-08-30,Accountant,Bayt.com,Indian,30,0,16003,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0227,2025-07-27,Executive Assistant,LinkedIn,Egyptian,33,1,6450,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0228,2025-01-22,Business Development Manager,Job Fair,Jordanian,43,0,6173,Offer Extended,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0229,2025-02-14,Data Analyst,Indeed,Pakistani,50,24,9741,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0230,2026-04-13,Software Engineer,Company Website,Jordanian,21,0,24785,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0231,2025-10-24,Content Writer,Referral,Egyptian,30,7,4407,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0232,2025-04-04,Sales Executive,Indeed,British,38,15,12999,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0233,2025-05-17,Executive Assistant,LinkedIn,Egyptian,30,7,25043,Rejected,Shortlisted,Not Scheduled,Nourah Saleh
+CND0234,2026-06-22,Software Engineer,Referral,Saudi,35,11,24836,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0235,2025-10-17,Customer Service Representative,Job Fair,Egyptian,52,2,9553,Interview Scheduled,Shortlisted,Scheduled,Layla Al-Otaibi
+CND0236,2026-01-16,Executive Assistant,Indeed,Filipino,34,1,7980,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0237,2026-05-20,Customer Service Representative,LinkedIn,Nepalese,32,10,15826,Interview Scheduled,Shortlisted,Scheduled,Layla Al-Otaibi
+CND0238,2025-07-28,Business Development Manager,LinkedIn,Filipino,27,6,10069,Offer Extended,Shortlisted,Completed - Passed,Omar Fahad
+CND0239,2025-02-19,Software Engineer,Referral,Indian,40,8,6227,Interviewed,Shortlisted,Completed - Passed,Omar Fahad
+CND0240,2025-10-06,Software Engineer,Bayt.com,Pakistani,27,1,3627,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0241,2025-05-31,Sales Executive,LinkedIn,Saudi,29,1,20181,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0242,2025-11-06,Software Engineer,Referral,Moroccan,43,2,7883,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0243,2025-02-14,Customer Service Representative,LinkedIn,Indian,43,10,6438,Hired,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0244,2025-11-08,Graphic Designer,Indeed,British,21,0,13176,Shortlisted,Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0245,2026-04-08,Warehouse Supervisor,Job Fair,Filipino,47,13,5801,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0246,2025-05-02,Customer Service Representative,Company Website,Jordanian,44,2,10440,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0247,2025-06-24,Data Analyst,LinkedIn,Indian,31,7,13048,Shortlisted,Shortlisted,Not Scheduled,Nourah Saleh
+CND0248,2025-12-27,Marketing Coordinator,Referral,Moroccan,28,5,10275,Shortlisted,Shortlisted,Not Scheduled,Omar Fahad
+CND0249,2025-03-21,Project Manager,LinkedIn,Saudi,52,5,8423,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0250,2026-03-02,Sales Executive,Job Fair,Indian,45,16,12894,Rejected,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0251,2025-02-27,Accountant,Indeed,Pakistani,25,3,13384,Interviewed,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0252,2026-01-05,Network Engineer,Company Website,Saudi,34,12,10349,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0253,2025-01-23,Project Manager,Company Website,Pakistani,21,0,9550,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0254,2025-02-10,Operations Supervisor,Referral,Filipino,25,4,13325,Interview Scheduled,Shortlisted,Scheduled,Khalid Ibrahim
+CND0255,2025-04-02,Executive Assistant,Referral,Saudi,41,9,5736,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0256,2025-12-29,Data Analyst,Indeed,Nepalese,31,7,13148,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0257,2025-01-13,Customer Service Representative,Job Fair,Syrian,43,21,12897,Interview Scheduled,Shortlisted,Scheduled,Maha Al-Ghamdi
+CND0258,2025-12-07,Sales Executive,LinkedIn,Yemeni,50,6,7704,Interview Scheduled,Shortlisted,Scheduled,Nourah Saleh
+CND0259,2025-01-23,HR Specialist,LinkedIn,Saudi,33,7,6188,Rejected,Shortlisted,Not Scheduled,Omar Fahad
+CND0260,2026-03-24,Operations Supervisor,LinkedIn,Yemeni,22,0,6420,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0261,2026-04-11,Content Writer,Walk-in,Egyptian,26,0,16129,Interviewed,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0262,2026-04-30,Accountant,Bayt.com,Indian,50,12,6059,Rejected,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0263,2026-03-04,Project Manager,Referral,British,54,1,13325,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0264,2025-11-09,Project Manager,LinkedIn,Sudanese,24,0,10082,Interviewed,Shortlisted,Completed - Passed,Nourah Saleh
+CND0265,2025-10-29,HR Specialist,LinkedIn,Indian,51,10,5711,Withdrawn,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0266,2025-03-31,Accountant,Recruitment Agency,Saudi,31,6,10169,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0267,2025-07-20,Customer Service Representative,Recruitment Agency,Pakistani,27,6,5547,Shortlisted,Shortlisted,Not Scheduled,Nourah Saleh
+CND0268,2025-12-10,Graphic Designer,LinkedIn,Egyptian,35,13,20354,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0269,2026-02-16,Data Analyst,Indeed,Saudi,22,1,7626,Interview Scheduled,Shortlisted,Scheduled,Yousef Al-Qahtani
+CND0270,2025-03-27,Sales Executive,Recruitment Agency,Egyptian,22,1,20054,Interviewed,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0271,2026-04-19,Sales Executive,LinkedIn,Indian,42,7,9824,Interview Scheduled,Shortlisted,Scheduled,Reem Al-Harbi
+CND0272,2025-03-31,HR Specialist,Referral,Saudi,30,3,8486,Under Review,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0273,2026-02-01,Accountant,Indeed,Indian,44,6,24911,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0274,2025-04-24,Marketing Coordinator,Company Website,Egyptian,42,15,5838,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0275,2025-11-26,Project Manager,Job Fair,Yemeni,46,23,7872,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0276,2025-08-11,Software Engineer,Recruitment Agency,Saudi,24,0,13021,Shortlisted,Shortlisted,Not Scheduled,Nourah Saleh
+CND0277,2026-02-27,Graphic Designer,Referral,Saudi,44,7,15711,Shortlisted,Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0278,2025-05-31,Operations Supervisor,Referral,Egyptian,43,15,10298,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0279,2026-04-22,Customer Service Representative,Company Website,Sudanese,37,14,13351,Under Review,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0280,2026-01-21,Business Development Manager,LinkedIn,Saudi,33,7,5507,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0281,2026-03-28,Sales Executive,Recruitment Agency,Indian,21,0,10227,Rejected,Shortlisted,Completed - Failed,Maha Al-Ghamdi
+CND0282,2026-04-05,Marketing Coordinator,Indeed,Saudi,43,21,7943,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0283,2026-04-17,Customer Service Representative,Job Fair,Saudi,44,13,16094,Withdrawn,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0284,2025-01-17,Software Engineer,Indeed,Bangladeshi,21,0,7681,Interview Scheduled,Shortlisted,Scheduled,Yousef Al-Qahtani
+CND0285,2025-10-11,Warehouse Supervisor,Indeed,Indian,34,8,12988,Rejected,Shortlisted,Completed - Failed,Reem Al-Harbi
+CND0286,2026-04-20,Sales Executive,Company Website,Filipino,27,3,16155,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0287,2026-06-07,Warehouse Supervisor,LinkedIn,Jordanian,55,18,13485,Shortlisted,Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0288,2025-07-18,Sales Executive,LinkedIn,Saudi,51,0,25113,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0289,2025-12-25,Content Writer,LinkedIn,Saudi,26,3,9980,Rejected,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0290,2026-05-11,Software Engineer,LinkedIn,Pakistani,41,6,8016,Shortlisted,Shortlisted,Not Scheduled,Omar Fahad
+CND0291,2026-03-07,Marketing Coordinator,LinkedIn,Filipino,22,1,25402,Rejected,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0292,2025-10-24,Data Analyst,Walk-in,Saudi,36,6,6195,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0293,2026-05-12,Project Manager,LinkedIn,Saudi,48,14,13068,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0294,2026-04-14,Sales Executive,LinkedIn,Saudi,42,0,8328,Applied,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0295,2025-02-25,HR Specialist,Company Website,Egyptian,32,0,13293,Under Review,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0296,2026-05-17,Customer Service Representative,Referral,Egyptian,37,0,12535,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0297,2025-02-08,Network Engineer,Referral,Saudi,39,16,7635,Shortlisted,Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0298,2025-01-05,Customer Service Representative,LinkedIn,Saudi,30,7,20024,Rejected,Shortlisted,Cancelled,Maha Al-Ghamdi
+CND0299,2025-11-18,Customer Service Representative,Company Website,Syrian,29,1,5580,Applied,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0300,2025-04-28,Sales Executive,Company Website,Saudi,41,9,7767,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0301,2025-12-06,Software Engineer,LinkedIn,Saudi,45,19,10355,Offer Extended,Shortlisted,Completed - Passed,Nourah Saleh
+CND0302,2025-05-27,Marketing Coordinator,Referral,Pakistani,38,14,24739,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0303,2025-11-04,Operations Supervisor,Recruitment Agency,Saudi,50,20,30012,Hired,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0304,2025-08-13,Software Engineer,Job Fair,Indian,48,23,13409,Rejected,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0305,2026-03-23,Accountant,LinkedIn,Nepalese,45,21,16168,Interviewed,Shortlisted,Completed - Passed,Maha Al-Ghamdi
+CND0306,2026-01-17,Customer Service Representative,Recruitment Agency,Pakistani,32,3,5512,Under Review,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0307,2025-10-04,Marketing Coordinator,LinkedIn,Filipino,48,12,20351,Rejected,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0308,2026-01-01,Customer Service Representative,Job Fair,Saudi,29,1,9816,Hired,Shortlisted,Completed - Passed,Omar Fahad
+CND0309,2026-02-01,Accountant,Recruitment Agency,Filipino,48,5,7628,Offer Extended,Shortlisted,Completed - Passed,Omar Fahad
+CND0310,2026-03-04,Accountant,LinkedIn,Bangladeshi,27,4,20316,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0311,2025-07-29,Graphic Designer,Indeed,American,51,8,8301,Under Review,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0312,2025-09-15,Business Development Manager,LinkedIn,Pakistani,40,0,25068,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0313,2025-04-13,Customer Service Representative,Company Website,Saudi,39,18,13221,Withdrawn,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0314,2026-01-28,Sales Executive,Recruitment Agency,Saudi,30,0,13266,Interviewed,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0315,2025-04-24,Warehouse Supervisor,LinkedIn,British,25,0,19698,Shortlisted,Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0316,2025-10-17,Operations Supervisor,LinkedIn,Saudi,23,0,9609,Hired,Shortlisted,Completed - Passed,Nourah Saleh
+CND0317,2025-12-10,Data Analyst,Company Website,Tunisian,42,1,7878,Rejected,Shortlisted,Completed - Failed,Layla Al-Otaibi
+CND0318,2025-12-14,Customer Service Representative,LinkedIn,Egyptian,54,23,7838,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0319,2026-05-14,Project Manager,Recruitment Agency,Moroccan,36,13,7983,Shortlisted,Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0320,2025-08-21,Software Engineer,Recruitment Agency,Indian,53,10,6004,Interviewed,Shortlisted,Completed - Passed,Layla Al-Otaibi
+CND0321,2025-03-31,Warehouse Supervisor,LinkedIn,Filipino,34,5,4149,Under Review,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0322,2025-01-31,Software Engineer,Company Website,Filipino,55,22,4129,Under Review,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0323,2025-09-12,Customer Service Representative,Indeed,Jordanian,53,22,10028,Offer Extended,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0324,2026-01-01,Customer Service Representative,LinkedIn,Saudi,42,13,15960,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0325,2026-02-16,Software Engineer,Indeed,Indian,37,10,9557,Rejected,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0326,2025-06-21,Warehouse Supervisor,Indeed,Indian,39,1,13399,Rejected,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0327,2025-01-08,Customer Service Representative,Indeed,Indian,43,19,7692,Under Review,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0328,2026-04-02,Sales Executive,Indeed,Filipino,39,16,7525,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0329,2026-03-19,Graphic Designer,Recruitment Agency,Pakistani,43,19,7608,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0330,2026-04-08,Customer Service Representative,Referral,Indian,24,3,5613,Interviewed,Shortlisted,Completed - Passed,Yousef Al-Qahtani
+CND0331,2025-04-20,HR Specialist,LinkedIn,Saudi,23,2,5895,Offer Extended,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0332,2025-08-04,Accountant,LinkedIn,Indian,21,0,16317,Rejected,Shortlisted,Completed - Failed,Layla Al-Otaibi
+CND0333,2025-10-09,Project Manager,Recruitment Agency,Moroccan,23,0,10460,Applied,Not Shortlisted,Not Scheduled,Layla Al-Otaibi
+CND0334,2025-03-23,Sales Executive,LinkedIn,Egyptian,24,2,7738,Interview Scheduled,Shortlisted,Scheduled,Maha Al-Ghamdi
+CND0335,2025-09-11,Graphic Designer,Job Fair,Sudanese,50,4,6010,Offer Extended,Shortlisted,Completed - Passed,Omar Fahad
+CND0336,2025-08-15,Accountant,Company Website,Sudanese,25,1,4455,Applied,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0337,2025-11-10,Software Engineer,Bayt.com,Jordanian,33,2,12689,Applied,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0338,2026-03-01,Content Writer,Indeed,Saudi,22,0,12620,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0339,2025-02-02,Accountant,Referral,Saudi,39,15,9726,Applied,Not Shortlisted,Not Scheduled,Omar Fahad
+CND0340,2025-04-19,Network Engineer,Recruitment Agency,Saudi,35,3,16451,Applied,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0341,2026-05-06,HR Specialist,LinkedIn,Jordanian,47,10,13240,Interview Scheduled,Shortlisted,Scheduled,Nourah Saleh
+CND0342,2026-06-11,Project Manager,Company Website,Yemeni,41,8,12927,Withdrawn,Not Shortlisted,Not Scheduled,Nourah Saleh
+CND0343,2025-07-28,Software Engineer,Job Fair,Filipino,47,9,9847,Applied,Not Shortlisted,Not Scheduled,Reem Al-Harbi
+CND0344,2025-02-20,Sales Executive,Indeed,Indian,46,19,9935,Hired,Shortlisted,Completed - Passed,Reem Al-Harbi
+CND0345,2025-10-29,Software Engineer,Referral,Saudi,33,12,7874,Applied,Not Shortlisted,Not Scheduled,Khalid Ibrahim
+CND0346,2025-05-18,Graphic Designer,Walk-in,Syrian,32,3,24715,Rejected,Not Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0347,2025-04-22,Software Engineer,Job Fair,Filipino,40,7,20143,Applied,Not Shortlisted,Not Scheduled,Maha Al-Ghamdi
+CND0348,2026-03-15,Warehouse Supervisor,LinkedIn,Moroccan,25,3,24688,Interviewed,Shortlisted,Completed - Passed,Khalid Ibrahim
+CND0349,2025-01-24,Network Engineer,LinkedIn,Indian,37,7,13344,Shortlisted,Shortlisted,Not Scheduled,Yousef Al-Qahtani
+CND0350,2025-12-26,Sales Executive,LinkedIn,Tunisian,51,10,7915,Interviewed,Shortlisted,Completed - Passed,Reem Al-Harbi
